@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ssc14.handy",
+    "module": "window-manager",
+    "version": "2.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "window-manager-2.0.1.jar",
+          "url": "window-manager-2.0.1.jar",
+          "size": 102161,
+          "sha512": "5d5a3e66bc3ee35d65543c109404f8e12ce58e52e6efd7491fef744772a8ae1ac9b6c83ecc9e104c52221d3b99b18d4c05489d5a75be4802adfac7e47055c847",
+          "sha256": "6c8e260c68382b54cd0a03c1dcaea03b9fe2015ef058149e00a1984842b19ebe",
+          "sha1": "de2dde392709d03f5ce378a7a539cfce8b2aa890",
+          "md5": "b60c7a92dc1c3b9e443e0cb3302886aa"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.lowdragmc.ldlib2",
+          "module": "ldlib2-neoforge-26.1",
+          "version": {
+            "requires": "26.1.2.43"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "window-manager-2.0.1.jar",
+          "url": "window-manager-2.0.1.jar",
+          "size": 102161,
+          "sha512": "5d5a3e66bc3ee35d65543c109404f8e12ce58e52e6efd7491fef744772a8ae1ac9b6c83ecc9e104c52221d3b99b18d4c05489d5a75be4802adfac7e47055c847",
+          "sha256": "6c8e260c68382b54cd0a03c1dcaea03b9fe2015ef058149e00a1984842b19ebe",
+          "sha1": "de2dde392709d03f5ce378a7a539cfce8b2aa890",
+          "md5": "b60c7a92dc1c3b9e443e0cb3302886aa"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "window-manager-2.0.1-sources.jar",
+          "url": "window-manager-2.0.1-sources.jar",
+          "size": 61266,
+          "sha512": "53d379596c22016f73c2ba2dc8457e0ea2701059d926adec30359fd91c423067f3e229410825bfc62c1b822fbd42d79184be2585dae11ca220cd6243c7b12d41",
+          "sha256": "c8baaf8a927084395c008f2f92b2494c099cf9e8e142df6f9d0e47c1e7925112",
+          "sha1": "c7068e54630922473d3f4b1f4ef5b3158f4264a0",
+          "md5": "960fbc3ecd0d3c2d5977fddfa7a08654"
+        }
+      ]
+    }
+  ]
+}
